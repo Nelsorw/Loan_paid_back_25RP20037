@@ -1,0 +1,3 @@
+prediction,prediction_label,full_name,probability_default,probability_payback,confidence,age,gender,marital_status,education_level,employment_status,loan_amount,annual_income,debt_to_income_ratio,interest_rate,credit_score,loan_purpose,grade_subgrade,prediction_timestamp
+0.0,Will Not Repay	,Nelson semedo,0.8484493335555024,0.15155066644449752,0.8484493335555024,35,Male,Married,Bachelor,Employed,15000,60000,35.5,8.5,420,Business,A1,2025-12-26 21:43:29
+0.0,Will Not Repay	,Jane Smith,0.5854224438838477,0.4145775561161523,0.5854224438838477,28,Female,Single,Master,Employed,25000,75000,30.0,7.2,750,Education,A2,2025-12-26 21:43:29
